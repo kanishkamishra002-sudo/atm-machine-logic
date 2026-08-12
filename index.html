@@ -8,30 +8,157 @@
 </head>
 
 <body>
-    <div class = "ATM"> 
 
-    <h1>ATM Machine </h1>
+<div class="ATM">
+
+    <h1>ATM Machine</h1>
     <p class="card-subtitle">Welcome to the ATM Machine</p>
 
-    <div class = "screen"> 
-    <h2> WELCOME USER'S!</h2>
-    <p>Please Enter Your Details.</p>
+    <!-- ATM LOGIN -->
+    <div class="screen">
 
-    <label> Card Number: </label>
-    <input type="text" id="cardNumber" placeholder="Enter Card Number">
+        <h2>WELCOME USER!</h2>
+        <p>Please Enter Your Details.</p>
 
-    <label> PIN: </label>
-    <input type="password" id="pin" placeholder="Enter  4-digit PIN">
+        <div class="demo-box">
+            <h3>Demo Credentials</h3>
+            <p>Card Number: <strong>1234567890123456</strong></p>
+            <p>PIN: <strong>1234</strong></p>
+            <small>Use these details to test the ATM.</small>
+        </div>
 
-    <p class="logic-text">
-        Card Valid AND PIN Correct AND Balance Sufficient AND ATM Has Cash AND Daily limit Not Exceeded
-    </p>
+        <label>Card Number:</label>
+        <input type="text" id="cardNumber" placeholder="Enter Card Number">
 
-    <button onclick="login()">Login</button>
-    <p id="message"></p>
+        <label>PIN:</label>
+        <input type="password" id="pin" placeholder="Enter 4-digit PIN">
 
-    <script src="script.js"></script>
+        <p class="logic-text">
+            Card Valid AND PIN Correct AND Balance Sufficient
+            AND ATM Has Cash AND Daily Limit Not Exceeded
+        </p>
+
+        <button onclick="login()">Login</button>
+
+        <p id="message"></p>
+
     </div>
+
+
+    <!-- TEST THE LOGIC -->
+    <section class="logic-section">
+
+        <h2>Test the Logic</h2>
+
+        <p>
+            Select the conditions that are TRUE and click
+            <strong>Check Logic</strong>.
+        </p>
+
+        <div class="conditions">
+
+            <label>
+                <input type="checkbox" id="conditionP">
+                <strong>P</strong> — Card is Valid
+            </label>
+
+            <label>
+                <input type="checkbox" id="conditionQ">
+                <strong>Q</strong> — PIN is Correct
+            </label>
+
+            <label>
+                <input type="checkbox" id="conditionR">
+                <strong>R</strong> — Balance is Sufficient
+            </label>
+
+            <label>
+                <input type="checkbox" id="conditionS">
+                <strong>S</strong> — ATM has Cash
+            </label>
+
+            <label>
+                <input type="checkbox" id="conditionT">
+                <strong>T</strong> — Daily Limit is Not Exceeded
+            </label>
+
+        </div>
+
+        <button onclick="checkLogic()">Check Logic</button>
+
+        <p id="logicResult"></p>
+
+    </section>
+
+
+    <!-- LOGIC EXPLANATION -->
+    <section class="logic-section">
+
+        <h2>Logic Behind the ATM</h2>
+
+        <p>
+            The ATM uses five logical conditions:
+        </p>
+
+        <div class="formula">
+            P ∧ Q ∧ R ∧ S ∧ T
+        </div>
+
+        <p>
+            Here, <strong>∧</strong> means AND.
+            Therefore, cash is dispensed only when
+            <strong>all five conditions are TRUE.</strong>
+        </p>
+
+        <div class="symbols">
+            <p><strong>P</strong> = Card Valid</p>
+            <p><strong>Q</strong> = PIN Correct</p>
+            <p><strong>R</strong> = Balance Sufficient</p>
+            <p><strong>S</strong> = ATM Has Cash</p>
+            <p><strong>T</strong> = Daily Limit Not Exceeded</p>
+        </div>
+
+    </section>
+
+
+    <!-- TRUTH TABLE -->
+    <section class="logic-section">
+
+        <h2>Truth Table</h2>
+
+        <p>
+            Since there are 5 propositions, the truth table contains
+            <strong>2⁵ = 32 combinations.</strong>
+        </p>
+
+        <div class="table-container">
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>P</th>
+                        <th>Q</th>
+                        <th>R</th>
+                        <th>S</th>
+                        <th>T</th>
+                        <th>P ∧ Q ∧ R ∧ S ∧ T</th>
+                    </tr>
+                </thead>
+
+                <tbody id="truthTableBody"></tbody>
+
+            </table>
+        </div>
+
+        <p class="truth-note">
+            Cash is dispensed only when the final result is TRUE.
+        </p>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
 
 </body>
 </html>

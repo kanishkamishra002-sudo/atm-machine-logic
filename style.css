@@ -1,121 +1,226 @@
 CSS
 
 /* ATM Machine Styles */
-body{
+body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background : #e8f0f7;
+    background: #e8f0f7;
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
     min-height: 100vh;
-
+    padding: 30px 15px;
+    box-sizing: border-box;
 }
 
-.ATM{
-    width: 450px;
+.ATM {
+    width: 900px;
+    max-width: 100%;
     background: #fff;
     padding: 30px;
     border-radius: 20px;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
     text-align: center;
-
+    box-sizing: border-box;
 }
 
-.ATM h1{
-    margin-bottom: 20px;
+.ATM h1 {
+    margin-bottom: 10px;
     color: #333;
-
 }
 
-.subtitle{
+.card-subtitle {
     color: #555;
     margin-bottom: 25px;
-
 }
 
-.screen{
+.screen {
     background: #eaf2f8;
     padding: 25px;
     border-radius: 15px;
     border: 2px solid #1f4e79;
-
 }
 
-.screen h2{
+.screen h2 {
     margin-top: 0;
-    margin-bottom: 10px;
     color: #1f4e79;
-
 }
 
-.screen label{
+.screen label {
     display: block;
     text-align: left;
     margin-top: 15px;
     margin-bottom: 5px;
     font-weight: bold;
-
 }
 
-.screen input{
+.screen input {
     width: 100%;
     padding: 10px;
-    margin-top: 6px;
     border: 1px solid #aaa;
     border-radius: 6px;
     box-sizing: border-box;
-
 }
 
-button{
+button {
     margin-top: 20px;
     padding: 12px 30px;
     border: none;
     border-radius: 8px;
     background: #1565c0;
-    color: #fff;
+    color: white;
     font-size: 16px;
     cursor: pointer;
-
 }
 
-button:hover{
+button:hover {
     background: #0d47a1;
-
 }
 
-#message{
+#message {
     margin-top: 20px;
     font-weight: bold;
     color: #333;
 }
 
-#message button{
+#message button {
     display: block;
     width: 100%;
     margin: 10px 0;
     padding: 12px;
-    border: none;
-    border-radius: 8px;
     background: #1f4e79;
     color: white;
-    font-size: 15px;
-    cursor: pointer;
 }
 
-#message button:hover {
-    background: #163a5c;
+.demo-box {
+    background: white;
+    border: 1px dashed #1f4e79;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 20px 0;
 }
 
-.logic-title {
-    margin-top: 20px;
-    font-weight: bold;
+.demo-box h3 {
+    margin-top: 0;
     color: #1f4e79;
+}
+
+.demo-box p {
+    margin: 6px;
 }
 
 .logic-text {
     font-size: 13px;
     color: #555;
     line-height: 1.5;
+}
+
+.logic-section {
+    margin-top: 30px;
+    padding: 25px;
+    background: #f4f8fb;
+    border-radius: 15px;
+    border: 1px solid #c5d6e5;
+}
+
+.logic-section h2 {
+    color: #1f4e79;
+}
+
+.conditions {
+    text-align: left;
+    max-width: 550px;
+    margin: 20px auto;
+}
+
+.conditions label {
+    display: block;
+    padding: 12px;
+    margin: 8px 0;
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.conditions input {
+    margin-right: 10px;
+}
+
+#logicResult {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.formula {
+    background: white;
+    border: 2px solid #1f4e79;
+    border-radius: 10px;
+    padding: 18px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #1f4e79;
+}
+
+.symbols {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    max-width: 500px;
+    margin: auto;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+th,
+td {
+    border: 1px solid #aaa;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background: #1f4e79;
+    color: white;
+}
+
+td {
+    font-weight: bold;
+}
+
+.truth-note {
+    font-weight: bold;
+    color: #1f4e79;
+}
+
+@media (max-width: 600px) {
+
+    .ATM {
+        padding: 15px;
+    }
+
+    .screen,
+    .logic-section {
+        padding: 15px;
+    }
+
+    .formula {
+        font-size: 18px;
+    }
+
+    th,
+    td {
+        padding: 6px;
+        font-size: 13px;
+    }
 }
